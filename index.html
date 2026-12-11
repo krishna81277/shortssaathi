@@ -17,6 +17,9 @@
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- AI proxy: warm the connection before the first generate/trends tap -->
+    <link rel="preconnect" href="https://script.google.com" />
+    <link rel="dns-prefetch" href="https://script.googleusercontent.com" />
     <meta name="theme-color" content="#0B0A14" />
     <link rel="manifest" href="./assets/manifest-CBQqlzmt.webmanifest" />
     <link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192-CtwH3a7-.png" />
@@ -36,13 +39,23 @@
         document.documentElement.dataset.theme = "dark";
       }
     </script>
+    <!-- Fonts load async (display=swap) so first paint never waits on Google Fonts -->
     <link
+      rel="preload"
+      as="style"
       href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,600&family=Instrument+Sans:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
+      onload="this.onload=null;this.rel='stylesheet'"
     />
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,600&family=Instrument+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+      />
+    </noscript>
   <style>.hookcard-inner{background:linear-gradient(165deg,#251b50 0%,#191238 55%,#120d2b 100%);box-shadow:0 28px 64px #04020ca8,inset 0 1px #fff8e721}[data-theme=light] .hookcard-inner{background:linear-gradient(165deg,#fff 0%,#fff5f9 60%,#ffe9f2 100%);box-shadow:0 22px 50px #db27771c,inset 0 1px #fffffff2}</style>
-  <script type="module" crossorigin src="./assets/index-BAh_ZhtS.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DDtwdc5r.css">
+  <script type="module" crossorigin src="./assets/index-BjZ57dtc.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/createLucideIcon-umXaAvXQ.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-CopH7w5N.css">
 </head>
   <body class="bg-surface text-on-surface font-body antialiased selection:bg-gold selection:text-on-gold">
     <div id="root"></div>
